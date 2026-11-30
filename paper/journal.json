@@ -1,5 +1,8 @@
 [
     {
+        "origin": "J. Zhang, K. Chi, and Q. Wang*, “DAGPID-Adapter: Downstream Adaptation of Remote Sensing Foundation Models for Optical-SAR Land-Cover Segmentation,” IEEE Geoscience and Remote Sensing Magazine (GRSM), 2026."
+    },
+    {
         "origin": "Z. Wang, W. Zhang, J. Zhou and Q. Wang*, “VGGT-Seg: Visual Geometry Grounded Transformer for Sparse Multi-view 3D Instance Segmentation,” IEEE Transactions on Circuits and Systems for Video Technology (T-CSVT), 2026.",
         "link":"2026 VGGT_Seg_TCSVT.pdf",
         "Code": [
