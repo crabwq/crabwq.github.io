@@ -1,5 +1,8 @@
 [
     {
+        "origin": "W. Jing, T. Yan, W. Zhang, and Q. Wang*, “From Language and Vision to Reliable Action: A Systems Survey of Foundation-Model Agents for Trustworthy Closed-Loop Autonomy,” IEEE Transactions on Systems, Man, and Cybernetics: Systems (T-SMCS), 2026."
+    },
+    {
         "origin": "J. Zhang, K. Chi, and Q. Wang*, “DAGPID-Adapter: Downstream Adaptation of Remote Sensing Foundation Models for Optical-SAR Land-Cover Segmentation,” IEEE Geoscience and Remote Sensing Magazine (GRSM), 2026."
     },
     {
