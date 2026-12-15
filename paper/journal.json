@@ -26,7 +26,7 @@
         ]
     },
     {
-        "origin": "B. Zhao, C. Yang, Q. Zhou, and Q. Wang*, “StructDiff: A Training-Free Framework for Precise Structural Control in Remote Sensing Image Synthesis,” IEEE Transactions on Multimedia (T-MM), 2026.",
+        "origin": "B. Zhao, C. Yang, Q. Zhou, and Q. Wang*, “StructDiff: A Training-Free Framework for Precise Structural Control in Remote Sensing Image Synthesis,” IEEE Transactions on Multimedia (T-MM), vol. 28, pp. 17524-17533, 2026.",
         "link":"2026 StructDiff.pdf",
         "Code": [
             "https://github.com/bxuanz/StructDiff"
@@ -40,7 +40,7 @@
         ]
     },
     {
-        "origin": "M. Zhang, J. Ren, J. Hu, W. Ni, J. Wu, and Q. Wang*, “Urban Dynamics Unveiled: Prompt-driven Building Fine-grained Change Detection,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS), 2026.",
+        "origin": "M. Zhang, J. Ren, J. Hu, W. Ni, J. Wu, and Q. Wang*, “Urban Dynamics Unveiled: Prompt-driven Building Fine-grained Change Detection,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS), vol. 64, Art no. 5637610, pp. 5637610-5637610, 2026.",
         "link": "2026 PromptCD_Final.pdf"
     },
     {
@@ -55,11 +55,11 @@
         ]
     },
     {
-        "origin": "W. Zhang, Y. Wu, S. Yu, S. Li, Q. Li, and Q. Wang*, “GPR-MVS: Global Propagation Regularization for Large Scale Multi-view Stereo,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS), 2026.",
+        "origin": "W. Zhang, Y. Wu, S. Yu, S. Li, Q. Li, and Q. Wang*, “GPR-MVS: Global Propagation Regularization for Large Scale Multi-view Stereo,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS), vol. 64, Art no. 5634710, pp. 5634710-5634710, 2026.",
         "link":"2026 GPR-MVS.pdf"
     },
     {
-        "origin": "Z. Yang, H. Yao, L. Tian, X. Zhao, Q. Li, and Q. Wang*, “Intra- and Cross-Scale Feature Interaction Network for Referring Remote Sensing Image Segmentation,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS), 2026.",
+        "origin": "Z. Yang, H. Yao, L. Tian, X. Zhao, Q. Li, and Q. Wang*, “Intra- and Cross-Scale Feature Interaction Network for Referring Remote Sensing Image Segmentation,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS), vol. 64, Art no. 5629310, pp. 5629310-5629310, 2026.",
         "link":"2026 refer.pdf",
         "Code": [
             "https://github.com/CVer-Yang/NWPU-Refer"
@@ -76,7 +76,7 @@
         ]
     },
     {
-        "origin": "Q. Zhou, J. Wu, Y. Jia, S. Zhou, J. Gao, W. Ni, and Q. Wang*, “Weakly Paired Remote Sensing Change Captioning with Large Multimodal Model,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS), 2026.",
+        "origin": "Q. Zhou, J. Wu, Y. Jia, S. Zhou, J. Gao, W. Ni, and Q. Wang*, “Weakly Paired Remote Sensing Change Captioning with Large Multimodal Model,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS), vol. 64, Art no. 4410310, pp. 4410310-4410310, 2026.",
         "link":"2026 WeCap.pdf",
         "Code": [
             "https://github.com/mrazhou/WeCap"
@@ -90,7 +90,7 @@
         ]
     },
     {
-        "origin": "Z. Yang, H. Yao, J. Wu, L. Tian, Q. Li, W. Ni, and Q. Wang*, “Spatial-Semantic Alignment and Change-aware Network for Remote Sensing Image Change Captioning,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS), 2026.",
+        "origin": "Z. Yang, H. Yao, J. Wu, L. Tian, Q. Li, W. Ni, and Q. Wang*, “Spatial-Semantic Alignment and Change-aware Network for Remote Sensing Image Change Captioning,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS), vol. 64, Art no. 5621611, pp. 5621611-5621611, 2026.",
         "link":"2026 change_caption_TGRS___Final___Copy.pdf",
         "Code": [
             "https://github.com/CVer-Yang/SACNet"
@@ -115,21 +115,21 @@
         ]
     },
     {
-        "origin": "Z. Yang, H. Yao, Q. Li, W. Ni, J. Wu, and Q. Wang*, “Semantic-Spatial Feature Refinement Network for Road Extraction from Remote Sensing Images,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS), 2026.",
+        "origin": "Z. Yang, H. Yao, Q. Li*, W. Ni, J. Wu, and Q. Wang*, “Semantic-Spatial Feature Refinement Network for Road Extraction from Remote Sensing Images,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS), vol. 64,  Art no. 5609710, pp. 1-10, 2026.",
         "link":"Semantic_Spatial_Feature_Refine_Network_for_Road_Extraction_from_Remote_Sensing_Images__Final.pdf",
         "Code": [
             "https://github.com/CVerYang/CRNet"
         ]
     },
     {
-        "origin": "H. Yao, Z. Yang, Q. Li, and Q. Wang*, “FSNet: Frequency-Spatial Joint Learning for Road Extraction from Remote Sensing Images,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS), 2026.",
+        "origin": "H. Yao, Z. Yang, Q. Li, and Q. Wang*, “FSNet: Frequency-Spatial Joint Learning for Road Extraction from Remote Sensing Images,” IEEE Transactions on Geoscience and Remote Sensing (T-GRS),  vol. 64, Art no. 5609110, pp. 1-10, 2026.",
         "link":"road_TGRS (3).pdf",
         "Code": [
             "https://github.com/jaybryant1/FSNet"
         ]
     },
     {
-        "origin": "Q. Li, Z. Yang, J. Cheng, and Q. Wang*, “Spatial-Frequency Feature Learning for Infrared Small Target Detection,” IEEE Transactions on Aerospace and Electronic Systems (T-AES), 2026."
+        "origin": "Q. Li, Z. Yang, J. Cheng, and Q. Wang*,” Spatial-Frequency Feature Learning for Infrared Small Target Detection,” IEEE Transactions on Aerospace and Electronic Systems (T-AES), vol. 62, pp. 4883-4894, 2026."
     },
     {
         "origin": "K. Liu, J. Zou, W. Zhang, Q. Li, and Q. Wang*, “MSDP-Net: Multi-scale Distribution Perception Network for Rotating Object Detection in Remote Sensing,” Pattern Recognition (PR), vol. 172, pp. 112740, 2026.",
@@ -158,7 +158,7 @@
         ]
     },
     {
-        "origin": "C. Yang, H. Ma, X. Han, Y. Yuan, and Q. Wang*, “Text-Pass Filter: An Efficient Scene Text Detector,” IEEE Transactions on Multimedia (T-MM), 2025.",
+        "origin": "C. Yang, H. Ma, X. Han, Y. Yuan, and Q. Wang*, “Text-Pass Filter: An Efficient Scene Text Detector,” IEEE Transactions on Multimedia (T-MM), vol. 28, pp. 5472-5486, 2026.",
         "link": "2025 TMM final.pdf"
     },
     {
@@ -166,7 +166,7 @@
         "link": "2025 TGRS.pdf"
     },
     {
-        "origin": "K. Chi, Q. Li, J. Chu, J. Li, and Q. Wang*, “Deep Reinforcement Learning for Lunar Polar Low-Light Enhancement,” IEEE Transactions on Multimedia (T-MM), 2025.",
+        "origin": "K. Chi, Q. Li, J. Chu, J. Li, and Q. Wang*, “Deep Reinforcement Learning for Lunar Polar Low-Light Enhancement,” IEEE Transactions on Multimedia (T-MM), vol. 28, pp. 5203-5215, 2026.",
         "link": "2025 FINAL VERSION(1).pdf"
     },
     {
@@ -199,7 +199,7 @@
         ]
     },
     {
-        "origin": "X. Han and Q. Wang*, “Compensating for the Incomplete with the Complete: An Efficient Scene Text Detector,” IEEE Transactions on Circuits and Systems for Video Technology (T-CSVT), 2025.",
+        "origin": "X. Han and Q. Wang*, “Compensating for the Incomplete with the Complete: An Efficient Scene Text Detector,” IEEE Transactions on Circuits and Systems for Video Technology (T-CSVT), vol. 35, no. 12, pp. 12096-12108, 2025.",
         "link": "2025 CIC.pdf",
         "Code": [
             "https://github.com/fengmulin/CIC"
@@ -232,11 +232,11 @@
         "link": "2025 paper007_clean.pdf"
     },
     {
-        "origin": "X. Han, C. Yang, J. Gao, and Q. Wang*, “Balancing Optimization Strategies and Practical Goals: An Efficient Scene Text Detector,” IEEE Transactions on Multimedia (T-MM), 2025.",
+        "origin": "X. Han, C. Yang, J. Gao, and Q. Wang*, “Balancing Optimization Strategies and Practical Goals: An Efficient Scene Text Detector,” IEEE Transactions on Multimedia (T-MM), vol. 28, pp. 426-438, 2026.",
         "link": "2025 FINAL_VERSION-3.pdf"
     },
     {
-        "origin": "K. Chi, W. Jing, J. Li, Q. Li, and Q. Wang*, “Cross-Modal Spherical Aggregation for Weakly Supervised Remote Sensing Shadow Removal,” IEEE Transactions on Multimedia (T-MM), 2025.",
+        "origin": "K. Chi, W. Jing, J. Li, Q. Li, and Q. Wang*, “Cross-Modal Spherical Aggregation for Weakly Supervised Remote Sensing Shadow Removal,” IEEE Transactions on Multimedia (T-MM), vol. 28, pp. 813-824, 2026.",
         "link": "2025 TMM-022300.pdf",
         "Code": [
             "https://github.com/chi-kaichen/S2-ShadowNet"
