@@ -64,25 +64,25 @@
         ]
     },
     {
-        "origin": "Q. Zhou, L. Yang, Y. Jia, J. Gao, W. Ni, J. Wu, and Q. Wang*, “Reasoning via Implicit Self-supervised Emergence for Instruction Segmentation,” Proc. AAAI Conference on Artificial Intelligence (AAAI), 2026.",
+        "origin": "Q. Zhou, L. Yang, Y. Jia, J. Gao, W. Ni, J. Wu, and Q. Wang*, “Reasoning via Implicit Self-supervised Emergence for Instruction Segmentation,” Proc. AAAI Conference on Artificial Intelligence (AAAI), vol. 40. Art no. 1526, pp. 13746-13754, 2026.",
         "link": "2025 RISE_AAAI26.pdf",
         "Code": [
             "https://github.com/mrazhou/RISE"
         ]
     },
     {
-        "origin": "M. Zhang, J. Hu, Q. Li, and Q. Wang*, “Exploring Generalizable Remote Sensing Change Detection via Low-Rank Exchange Adaptation of Vision Foundation Model,” Proc. AAAI Conference on Artificial Intelligence (AAAI), 2026.",
+        "origin": "M. Zhang, J. Hu, Q. Li, and Q. Wang*, “Exploring Generalizable Remote Sensing Change Detection via Low-Rank Exchange Adaptation of Vision Foundation Model,” Proc. AAAI Conference on Artificial Intelligence (AAAI), vol. 40. Art no. 1406, 126, pp. 12663-12671, 2026.",
         "link": "2025 GenCD_CRC.pdf",
         "Code": [
             "https://github.com/ptdoge/LREA"
         ]
     },    
     {
-        "origin": "X. Zhao, H. Bai, Q. Li, and Q. Wang*, “Quantized Memory-Efficient Full-Parameter Tuning with Sign Descent Optimization,” Proc. IEEE International Conference on Multimedia and Expo (ICME), 2025.",
+        "origin": "X. Zhao, H. Bai, Q. Li, and Q. Wang*, “Quantized Memory-Efficient Full-Parameter Tuning with Sign Descent Optimization,” Proc. IEEE International Conference on Multimedia and Expo (ICME), pp. 1-6, 2025.",
         "link": "2025 ICME_CR.pdf"
     },
     {
-        "origin": "Q. Zhou, J. Gao, and Q. Wang*, “Scale Efficient Training for Large Datasets,” Proc. IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2025.",
+        "origin": "Q. Zhou, J. Gao, and Q. Wang*, “Scale Efficient Training for Large Datasets,” Proc. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 20458-20467, 2025.",
         "link": "2025 main.pdf",
         "Code": [
             "https://github.com/mrazhou/SeTa"
