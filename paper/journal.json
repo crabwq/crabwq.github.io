@@ -129,7 +129,8 @@
         ]
     },
     {
-        "origin": "Q. Li, Z. Yang, J. Cheng, and Q. Wang*, “Spatial-Frequency Feature Learning for Infrared Small Target Detection,” IEEE Transactions on Aerospace and Electronic Systems (T-AES), vol. 62, pp. 4883-4894, 2026."
+        "origin": "Q. Li, Z. Yang, J. Cheng, and Q. Wang*, “Spatial-Frequency Feature Learning for Infrared Small Target Detection,” IEEE Transactions on Aerospace and Electronic Systems (T-AES), vol. 62, pp. 4883-4894, 2026.",
+        "link":"2026 SFLNet.pdf"
     },
     {
         "origin": "K. Liu, J. Zou, W. Zhang, Q. Li, and Q. Wang*, “MSDP-Net: Multi-scale Distribution Perception Network for Rotating Object Detection in Remote Sensing,” Pattern Recognition (PR), vol. 172, pp. 112740, 2026.",
@@ -233,11 +234,11 @@
     },
     {
         "origin": "X. Han, C. Yang, J. Gao, and Q. Wang*, “Balancing Optimization Strategies and Practical Goals: An Efficient Scene Text Detector,” IEEE Transactions on Multimedia (T-MM), vol. 28, pp. 426-438, 2026.",
-        "link": "2025 FINAL_VERSION-3.pdf"
+        "link": "2026 BOSPG.pdf"
     },
     {
         "origin": "K. Chi, W. Jing, J. Li, Q. Li, and Q. Wang*, “Cross-Modal Spherical Aggregation for Weakly Supervised Remote Sensing Shadow Removal,” IEEE Transactions on Multimedia (T-MM), vol. 28, pp. 813-824, 2026.",
-        "link": "2025 TMM-022300.pdf",
+        "link": "2026 S2-ShadowNet.pdf",
         "Code": [
             "https://github.com/chi-kaichen/S2-ShadowNet"
         ]
